@@ -1,0 +1,7 @@
+{
+  "name": "SmartNotes AI",
+  "description": "An AI-powered academic assistant to help you study smarter. Paste your study materials, ask questions, and get answers grounded in your text.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
